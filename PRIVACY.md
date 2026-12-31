@@ -1,6 +1,6 @@
 # Early Bird Special: Privacy Policy
 
-_Last updated: 28 December 2026_
+_Last updated: 31 December 2026_
 
 Early Bird Special is a game for Android made by an independent developer in Australia ("the developer"). This page explains what happens to your information when you play it.
 
@@ -12,7 +12,7 @@ Early Bird Special is a game for Android made by an independent developer in Aus
 
 ## What the game stores on your device
 
-Your best score, sound settings and whether you have seen the instructions. This is never sent to the developer. Uninstalling the game or clearing its storage deletes it.
+Your progress (saved shift, tips, upgrades, jobs and guest book), your sound settings and whether you have seen the instructions. This is never sent to the developer. Uninstalling the game or clearing its storage deletes it.
 
 ## What Google collects to show ads
 
