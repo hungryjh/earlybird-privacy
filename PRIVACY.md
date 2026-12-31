@@ -14,6 +14,8 @@ Early Bird Special is a game for Android made by an independent developer in Aus
 
 Your progress (saved shift, tips, upgrades, jobs and guest book), your sound settings and whether you have seen the instructions. This is never sent to the developer. Uninstalling the game or clearing its storage deletes it.
 
+The game reads your phone's motion sensor while you play, so that shaking the phone works as a move. The readings are used at that moment only. They are not stored or sent anywhere.
+
 ## What Google collects to show ads
 
 If you are knocked out, you can choose to watch an ad to carry on. The ads come from Google AdMob, which is built into the game and connects to Google when the game starts so an ad is ready. Google's advertising software may collect and share:
